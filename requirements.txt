@@ -1,0 +1,8 @@
+﻿mujoco>=4.1.0
+mujoco-menagerie
+gymnasium
+stable-baselines3
+matplotlib
+imageio[ffmpeg]
+pillow
+numpy

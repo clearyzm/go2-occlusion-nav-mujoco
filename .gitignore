@@ -1,0 +1,11 @@
+﻿venv/
+__pycache__/
+*.zip
+go2_test.mp4
+comparison_split.mp4
+failure_case.mp4
+record_go2.py
+corner_scene.py
+train_and_compare.py
+export_best_video.py
+finetune_eval.py

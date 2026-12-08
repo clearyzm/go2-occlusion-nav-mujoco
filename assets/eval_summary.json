@@ -1,0 +1,14 @@
+{
+  "baseline": {
+    "success_rate_pct": 100.0,
+    "collision_rate_pct": 0.0,
+    "avg_min_clearance_m": 0.57,
+    "avg_travel_time_s": 9.2
+  },
+  "risk_aware": {
+    "success_rate_pct": 100.0,
+    "collision_rate_pct": 0.0,
+    "avg_min_clearance_m": 1.03,
+    "avg_travel_time_s": 10.04
+  }
+}
