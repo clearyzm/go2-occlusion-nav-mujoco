@@ -2,7 +2,7 @@
 
 A hierarchical reinforcement learning benchmark for **safe blind-corner human–robot navigation** on a 3D Unitree Go2 quadruped in **MuJoCo 4.1**, comparing a standard goal-directed **Baseline PPO** against an **Occlusion- & Risk-Aware PPO** planner.
 
-[assets/training_curves.png]
+<img src="assets/training_curves.png" alt="PPO Training Convergence Curves" width="100%">
 
 > **Demo Video**: Watch `assets/showcase_split.mp4` — Left: Baseline PPO squeezes past the emerging pedestrian at `0.57 m`; Right: Risk-Aware PPO yields proactively with `1.03 m` clearance and smoothly completes the turn to the green goal pad.
 
